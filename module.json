@@ -1,0 +1,12 @@
+{
+    "metamodule": false,
+    "summary": "A Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.",
+    "sourceUrl": "https://github.com/ukriu/HyperUnlocked",
+    "additionalAuthors": [
+        {
+            "type": "add",
+            "name": "ukriu",
+            "link": "https://github.com/ukriu"
+        }
+    ]
+}
