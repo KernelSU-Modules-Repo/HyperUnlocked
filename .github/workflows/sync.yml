@@ -61,7 +61,7 @@ jobs:
           make_latest: ${{ matrix.tag == needs.get_missing_tags.outputs.latest }}
           file: "${{ env.MODULE_NAME }}.zip"
           body: ${{ env.RELEASE_BODY }}
-          generate_release_notes: true
+          generate_release_notes: false
 
       - uses: actions/attest-build-provenance@v3
         with:
