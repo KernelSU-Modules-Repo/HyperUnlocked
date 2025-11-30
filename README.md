@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> The source code of this repository is located at [github.com/ukriu/HyperUnlocked](https://github.com/ukriu/HyperUnlocked).
+> The source code of this repository is located at [github.com/ukriu/HyperUnlocked](https://github.com/ukriu/HyperUnlocked).  
 > If you have any issues please create them there.
 
 
